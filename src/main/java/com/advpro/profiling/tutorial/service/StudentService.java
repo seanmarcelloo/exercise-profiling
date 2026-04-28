@@ -22,6 +22,21 @@ public class StudentService {
     @Autowired
     private StudentCourseRepository studentCourseRepository;
 
+//    public List<StudentCourse> getAllStudentsWithCourses() {
+//        List<Student> students = studentRepository.findAll();
+//        List<StudentCourse> studentCourses = new ArrayList<>();
+//        for (Student student : students) {
+//            List<StudentCourse> studentCoursesByStudent = studentCourseRepository.findByStudentId(student.getId());
+//            for (StudentCourse studentCourseByStudent : studentCoursesByStudent) {
+//                StudentCourse studentCourse = new StudentCourse();
+//                studentCourse.setStudent(student);
+//                studentCourse.setCourse(studentCourseByStudent.getCourse());
+//                studentCourses.add(studentCourse);
+//            }
+//        }
+//        return studentCourses;
+//    }
+
     public List<StudentCourse> getAllStudentsWithCourses() {
         List<Student> students = studentRepository.findAll();
         List<StudentCourse> allStudentCourses = studentCourseRepository.findAll(); // Ambil semua data sekaligus di luar loop
