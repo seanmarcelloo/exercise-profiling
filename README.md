@@ -34,3 +34,15 @@
 
 ## after optimization
 ![img_23.png](img_23.png)
+
+## after 2 (all student name)
+![img_24.png](img_24.png)
+
+
+## highest gpa
+### before 
+![img_25.png](img_25.png)
+![img_26.png](img_26.png)
+### after
+![img_27.png](img_27.png)
+![img_28.png](img_28.png)
